@@ -1,0 +1,53 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pyf1-qh1105"
+version = "0.1.0"
+description = "Calculate F1 race statistics and driver performance metrics."
+authors = [
+    { name = "Quan Hoang", email = "qh1105@student.ubc.ca" },
+]
+license = "MIT"
+readme = "README.md"
+requires-python = ">=3.9"
+classifiers = [
+    "Development Status :: 2 - Pre-Alpha",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3 :: Only",
+]
+keywords = ["f1", "formula1", "racing", "lap times", "statistics"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/quandothoang/pyf1-qh1105"
+"Source Code" = "https://github.com/quandothoang/pyf1-qh1105"
+"Bug Tracker" = "https://github.com/quandothoang/pyf1-qh1105/issues"
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-cov",
+]
+
+# Hatch environments
+[tool.hatch.envs.default]
+dependencies = [
+    "pytest",
+    "pytest-cov",
+]
+
+[tool.hatch.envs.default.scripts]
+test = "pytest tests/ --cov=pyf1_qh1105"
+test-unit = "pytest tests/unit/"
+
+[tool.hatch.envs.docs]
+dependencies = [
+    "sphinx",
+    "pydata-sphinx-theme",
+]
+
+[tool.hatch.envs.docs.scripts]
+build = "sphinx-build docs docs/_build"
