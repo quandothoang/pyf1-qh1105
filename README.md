@@ -2,6 +2,9 @@
 
 Calculate F1 race statistics and driver performance metrics!
 
+TestPyPi URL: https://test.pypi.org/project/pyf1-qh1105/
+
+
 ## Installation
 
 ```bash
